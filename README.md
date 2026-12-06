@@ -13,7 +13,7 @@ Proyek ini menganalisis hubungan antara cakupan vaksinasi dengan perkembangan ka
 |------|-----|-------|----------|
 | Jana Rohman Wasiso | 123140046 | [peran] | 10-046-JanaRohman |
 | Exaudi Amin Hutasoit | 123140161 | [peran] | 16-123140161-ExaudiAminHutasoit |
-| Adelia Ramadani | 123140183 | [peran] | 07-183-AdeliaRamadani |
+| Adelia Ramadani | 123140183 | [peran] | https://github.com/07-183-AdeliaRamadani |
 | Yuni Okta Safitri | 123140213 | [peran] | yunioktasafitri |
 
 ## 3. Arsitektur Pipeline
