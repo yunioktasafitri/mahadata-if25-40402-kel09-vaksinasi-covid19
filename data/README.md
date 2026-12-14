@@ -2,7 +2,7 @@
 
 ## Menyiapkan salinan tim
 
-Jalankan dari akar proyek. Untuk mengimpor tanpa menimpa file lama, gunakan `bash scripts/get_data.sh "/lokasi/folder-tim"` dengan jalur sumber absolut. Alternatif manual berikut juga tersedia. Buat folder dengan `mkdir -p data/raw`. Salin berkas berikut dari Drive tim ke folder tersebut. Gunakan nama persis di tabel, hilangkan tambahan (1) dari nama unduhan. Jangan unggah data mentah. Periksa tiga berkas audit dengan `sha256sum -c results/historis/sumber.sha256` pada Linux. Perbedaan hash berarti salinan berbeda.
+Jalankan dari akar proyek. Untuk mengimpor tanpa menimpa file lama, gunakan `bash scripts/get_data.sh "/lokasi/folder-tim"` dengan jalur sumber absolut. Alternatif manual berikut juga tersedia. Buat folder dengan `mkdir -p data/raw`. Salin berkas berikut dari Drive tim ke folder tersebut. Gunakan nama persis di tabel, hilangkan tambahan (1) dari nama unduhan. Jangan unggah data mentah. Untuk memeriksa berkas yang tersedia di Linux, jalankan `sha256sum --ignore-missing -c results/revisi/sumber.sha256`. Pastikan setiap berkas yang ingin diperiksa muncul dalam hasil. Perbedaan hash berarti salinan berbeda.
 
 | Berkas | Skema minimum dan cakupan | Asal |
 |---|---|---|
