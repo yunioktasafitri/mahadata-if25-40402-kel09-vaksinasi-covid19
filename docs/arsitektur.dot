@@ -1,0 +1,19 @@
+digraph G {
+graph[rankdir=TB, bgcolor="#f6f9fb",pad=.32,nodesep=.3,ranksep=.42,dpi=140]
+node[shape=box,style="rounded,filled",color="#bfd4df",fillcolor="white",fontname="DejaVu Sans",fontsize=11,fontcolor="#16394d",margin=".22,.14"]
+edge[color="#56778a",arrowsize=.68]
+a[label="OWID · harian\nnegara dan tanggal"]
+b[label="Spark DataFrame\nfilter, pemeriksaan, agregasi"]
+c[label="Parquet lokal\nnegara × minggu",fillcolor="#153e56",fontcolor="white"]
+d[label="Fitur t dan riwayat\ntarget t + 1"]
+e[label="Latih → validasi → uji\nBaseline, LR, RF, GBT"]
+f[label="Metrik dan dasbor HTML",fillcolor="#d3f2e9"]
+g[label="Spearman per tahun\ndan benua",fillcolor="#d3f2e9"]
+h[label="WHO mingguan dan\ncountry_vaccinations"]
+i[label="Pembandingan ISO × minggu\nselisih dan cakupan",fillcolor="#d3f2e9"]
+a->b->c->d->e->f
+c->g
+c->i
+h->i
+{rank=same;c;h}
+}
