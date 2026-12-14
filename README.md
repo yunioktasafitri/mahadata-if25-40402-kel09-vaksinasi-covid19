@@ -10,14 +10,14 @@ Kelompok 9 (Kelas R)  |  Dosen pengampu **Meida Cahyo Untoro, S.Kom., M.Kom.**
 
 Tim mengukur hubungan antara cakupan vaksinasi lengkap dan kasus serta kematian per juta penduduk menurut benua dan tahun. Data mencakup 2021, 2022 dan sebagian 2023. Untuk memprediksi kasus minggu berikutnya, tim membandingkan tiga model Spark ML dengan prediksi sederhana yang memakai jumlah kasus per juta pada minggu berjalan.
 
-## 2. Anggota dan Peran
+## 2. Anggota dan Pembagian Tugas
 
-| Nama | NIM | Peran | Akun Git |
+| Nama | NIM | Tanggung jawab | Akun Git |
 |---|---|---|---|
-| Jana Rohman Wasiso | 123140046 | Perlu konfirmasi tim | [10-046-JanaRohman](https://github.com/10-046-JanaRohman) |
-| Exaudi Amin Hutasoit | 123140161 | Perlu konfirmasi tim | [16-123140161-ExaudiAminHutasoit](https://github.com/16-123140161-ExaudiAminHutasoit) |
-| Adelia Ramadani | 123140183 | Perlu konfirmasi tim | [07-183-AdeliaRamadani](https://github.com/07-183-AdeliaRamadani) |
-| Yuni Okta Safitri | 123140213 | Perlu konfirmasi tim | [yunioktasafitri](https://github.com/yunioktasafitri) |
+| Jana Rohman Wasiso | 123140046 | Menata repositori, memeriksa kualitas data dan membandingkan data OWID dengan WHO, terutama untuk wilayah berpenduduk kecil. | [10-046-JanaRohman](https://github.com/10-046-JanaRohman) |
+| Exaudi Amin Hutasoit | 123140161 | Mengintegrasikan alur PySpark, mengembangkan dasbor dan grafik korelasi, serta mendokumentasikan cara menjalankan proyek. | [16-123140161-ExaudiAminHutasoit](https://github.com/16-123140161-ExaudiAminHutasoit) |
+| Adelia Ramadani | 123140183 | Memeriksa pembagian data berdasarkan waktu, memvalidasi metrik dan mencocokkan hasil dengan laporan serta slide presentasi. | [07-183-AdeliaRamadani](https://github.com/07-183-AdeliaRamadani) |
+| Yuni Okta Safitri | 123140213 | Melakukan analisis eksploratif, menyusun fitur mingguan dan membandingkan model prediksi dengan metode dasar. | [yunioktasafitri](https://github.com/yunioktasafitri) |
 
 ## 3. Arsitektur
 
