@@ -4,7 +4,7 @@ Tugas Besar Mahadata (IF25-40402), Program Studi Teknik Informatika, Institut Te
 
 Kelompok 9 (Kelas R)  |  Dosen pengampu **Meida Cahyo Untoro, S.Kom., M.Kom.**
 
-[Notebook utama](notebooks/EDA_Kel09_Revisi.ipynb) · [Alur proyek](docs/ALUR.md) · [Tabel evaluasi](results/revisi/metrik.csv)
+[Notebook utama](notebooks/EDA_Kel09_Revisi.ipynb) - [Alur proyek](docs/ALUR.md) - [Tabel evaluasi](results/revisi/metrik.csv)
 
 ## 1. Ringkasan
 
